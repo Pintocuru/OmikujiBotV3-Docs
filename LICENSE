@@ -1,3 +1,18 @@
+# Documentation and text
+
+Unless otherwise noted, the documentation and text content in this repository,
+including README files and templates, are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Pintocuru
+
+# Scripts
+
+The scripts in this repository, including `src/expandEmbeds.js`, are licensed
+under the MIT License:
+
 MIT License
 
 Copyright (c) 2026 Pintocuru
@@ -20,9 +35,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Excluded materials
+# Excluded materials
 
-Image files and other third-party materials in this repository are not covered
-by this license. Their copyright and usage conditions remain with their
+Image files and third-party materials in this repository are not covered by the
+licenses above. Their copyright and usage conditions remain with their
 respective rights holders. Any source, attribution, or separate license notice
 provided for such materials must be followed.

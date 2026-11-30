@@ -1,4 +1,7 @@
-1. [テンプレートのインストール方法](https://github.com/Pintocuru/OmikenReadme/blob/main/docs/TemplateInstall/README.md)
-2. [おみくじBOT のアップグレード](/template/jp/installation/installation_VersionUp.md)
-3. [【推奨】おみくじBOT 用 WordParty 2.0 の導入方法](/core/OmikenWordParty/README.ja.md#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%96%B9%E6%B3%95-installation)
-   - [おみくじBOT 用 WordParty 2.0 とは？](/core/OmikenWordParty/README.ja.md#%E3%81%93%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%81%AF%E4%BD%95features)
+> **【重要】OBS 33 以降をご利用の場合**
+>
+> OBS 33 以降では、セキュリティ仕様の変更により、従来の導入方法では OneComme との通信ができない場合があります。
+> 以下の導入方法を必ず確認してください（特に2番）
+
+1. [わんコメ カスタムテンプレートの導入](/template/jp/installation/installation_TemplateInstall.md)
+2. [OBSにテンプレートを入れる](/core/OmikujiBot/sub/obs33_Installation.md)

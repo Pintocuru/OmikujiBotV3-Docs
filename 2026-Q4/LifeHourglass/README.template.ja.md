@@ -33,9 +33,13 @@
 
 ## カスタマイズ（Customization）
 
-### 「おみくじBOT エディター」で自由におみくじを編集できる
+### 「おみくじBOT エディター」でカラー変更を行う
 
-![customization_ConfigEditor](../../template/jp/customization/customization_ConfigEditor.md)
+![](../../images/LifeHourglass-1796019329378.webp)
+
+- 有料版には、**おみくじBOT エディター**（おみくじデータ編集用アプリ）が付属しています。
+- アプリと同じフォルダにある **`editor.html`** を開くと起動できます。
+- 詳しくは [おみくじBOT エディター README](/core/ConfigEditor/README.md) をご覧ください。
 
 ![faq_OmikujiBotSection](../../template/jp/faq/faq_OmikujiBotSection.md)
 
@@ -50,6 +54,10 @@
 ### 画像・イラスト等について
 
 ![license_PackageImage](../../template/jp/license/license_PackageImage.md)
+
+![](../../images/LifeHourglass-1796019531059.webp)
+
+個人情報の扱いが大変な時代になってしまったよねぇ…
 
 ### アプリ本体（ジェネレーター・エディター・プラグイン）
 

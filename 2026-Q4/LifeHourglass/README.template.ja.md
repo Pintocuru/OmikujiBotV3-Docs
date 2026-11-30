@@ -2,6 +2,8 @@
 
 最終更新日：<% tp.date.now('YYYY/MM/DD') %>
 
+![](../../images/LifeHourglass-1796020325734.webp)
+
 ## このテンプレートは何？（Features）
 
 ### リスナーの視聴時間、結晶化します

@@ -34,7 +34,7 @@ https://x.com/pintocuru
 
 ▼ インストール方法
 GitHub にて公開しています
-https://github.com/Pintocuru/OmikujiBot-Docs/blob/main/2026-Q2/TweetSpiki/README.ja.md
+https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/2026-Q4/LifeHourglass/README.ja.md
 
 ▼ おみくじBOT プラグイン V3（おみくじBOT用補助プラグイン、無料）
 https://pintocuru.booth.pm/items/8025642

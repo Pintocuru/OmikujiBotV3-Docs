@@ -14,7 +14,7 @@
 OBS 33 以降では、セキュリティ強化により、わんコメの推奨とは異なる手順で OBS に追加する必要があります。（追加方法を誤ると、正常に表示されなくなります）
 
 ▼ 詳しくは下記をご覧ください。
-https://github.com/Pintocuru/OmikujiBotV3/blob/main/docs/template/jp/installation/Installation_31_OBS33-install-guide.md
+https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/core/OmikujiBot/sub/obs33_Installation.md
 
 ```
 
@@ -37,7 +37,7 @@ GitHub にて公開しています
 https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/2026-Q4/LifeHourglass/README.ja.md
 
 ▼ おみくじBOT プラグイン V3（おみくじBOT用補助プラグイン、無料）
-https://pintocuru.booth.pm/items/8025642
+https://pintocuru.booth.pm/items/9259437
 
 ▼ 必要環境
 わんコメ（配信者のためのコメントアプリ）

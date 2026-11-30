@@ -2,6 +2,8 @@
 
 最終更新日：2026/11/30
 
+![](../../images/LifeHourglass-1796020325734.webp)
+
 ## このテンプレートは何？（Features）
 
 ### リスナーの視聴時間、結晶化します
@@ -80,6 +82,10 @@
 - [Q. 評価ブロック チートシート](/core/ConfigEditor/sub/VariablePlaceholderCheatSheet.md)
 - [Q. おみくじ表示時、好きなサウンドを鳴らすには](/template/jp/faq/OmikujiEdit/faq_OmikujiSoundPage.md)
 - [Q. おみくじ表示時にWordPartyを鳴らす](/template/jp/faq/OmikujiEdit/faq_OmikujiWordPartyPage.md)
+
+### Q. 「個人情報が流出するバージョン」はあるんですか？
+
+あってたまるか。
 
 ## トラブルシューティング (Troubleshooting)
 

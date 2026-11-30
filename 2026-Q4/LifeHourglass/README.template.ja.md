@@ -45,6 +45,10 @@
 
 ![faq_OmikujiBotSection](../../template/jp/faq/faq_OmikujiBotSection.md)
 
+### Q. 「個人情報が流出するバージョン」はあるんですか？
+
+あってたまるか。
+
 ![troubleshooting_OmikujiBotSection](../../template/jp/troubleshooting/troubleshooting_OmikujiBotSection.md)
 
 ## ライセンス（License）

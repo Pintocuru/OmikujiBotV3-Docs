@@ -20,7 +20,8 @@ https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/core/OmikujiBot/sub/obs
 
 ### 段落
 
-#### 💝 あなたの配信、まずは無料版で応援します！
+```
+💝 あなたの配信、まずは無料版で応援します！
 
 無料版をご利用の際は、Xのフォローをお願いしています。
 RTは任意ですが、応援していただけると励みになります。
@@ -29,8 +30,10 @@ RTは任意ですが、応援していただけると励みになります。
 
 ■ Pintocuru（せすじピンとしてます）
 https://x.com/pintocuru
+```
 
-#### 🛠️インストールと必要環境
+```
+🛠️インストールと必要環境
 
 ▼ インストール方法
 GitHub にて公開しています
@@ -42,6 +45,7 @@ https://pintocuru.booth.pm/items/9259437
 ▼ 必要環境
 わんコメ（配信者のためのコメントアプリ）
 https://onecomme.com/
+```
 
 #### 埋め込みコード
 

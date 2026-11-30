@@ -1,13 +1,14 @@
 # おみくじBOT OmikujiBot
 
-最終更新日：2026/11/26
+最終更新日：2026/11/30
 
-配信者のためのコメントアプリ「わんコメ」で使用できる、BOT ソフトウェアです。
+OmikujiBot は、配信者向けコメントアプリ「わんコメ」で動作するアプリケーションを構築するソフトウェアです。共通の OmikujiBot エンジンは Generator、Console、Plugin などで構成され、配布パッケージによって搭載される機能や利用方法が異なります。
+
+Generator は Plugin がなくても利用できます。一方、Console はユーザー管理や Generator の情報閲覧などを提供する汎用操作・管理環境で、Plugin とサーバーが必要です。Plugin は OmikujiBot 専用のわんコメプラグインで、エンジンの機能拡張や Console との連携を担います。
 
 このテンプレートは、下記のパッケージの内容を含みます。
 
 - [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
-
 
 ## はじめに（Intro）
 
@@ -15,39 +16,22 @@
 - 本ソフトウェアの利用は自己責任でお願いいたします。
 - 仕様は予告なく変更される場合があります。
 
-
-## このテンプレートは何？（Features）
+## このアプリは何？（Features）
 
 ![](../../images/OmikujiBot-1792770376331.webp)
 
-### 🎯 わんコメに BOT 機能を付与するジェネレーター
+### 🎯 OmikujiBot エンジン
 
-- 【おみくじBOT OmikujiBot】は、わんコメに BOT 機能を付与するジェネレーターです。
-- 特定のワード (おみくじ 等) をチャットに投稿することで、ランダムな結果を配信画面に表示します。
-- 初見さん (初めてのコメント) や、通算 100 回目のコメントなど、特定の条件で発動し、配信画面に表示することも可能です。
+OmikujiBot エンジンは、配布パッケージの用途に応じて、次のような機能や仕組みを提供します。
 
-### ✨【おみくじBOT OmikujiBot】で、できること
+- **Generator**：コメントなどのイベントを処理し、配信画面に表示する内容を生成します。Plugin がなくても利用できます。
+- **Console**：ユーザー管理、Generator の情報閲覧、ゲームなどを提供する汎用操作・管理環境です。利用には Plugin とサーバーが必要です。
+- **Plugin**：OmikujiBot 専用のわんコメプラグインです。サーバー API を提供し、機能拡張や Console との連携を担います。
+- **Editor**：対応するパッケージでは、設定データを編集して機能や表示をカスタマイズできます。
 
-1. **コメントに反応する【おみくじシステム】**
-   - `おみくじ` とコメントすると、今日の運勢をランダムで表示
-   - `じゃんけん` のような複雑なおみくじ結果も表示できる
-   - `スイカジェネレーター` などのミニゲームで楽しむ
-2. **[【おみくじBOT エディター】](/core/ConfigEditor/README.md) で多彩なおみくじを自作できる**
-   - おみくじの内容は、自由に編集可能
-   - フキダシの大きさ・色替え・アニメーションも自由に変更可能
-   - わんコメの機能「WordParty」を使い、自由に演出を表示可能
-3. **【初見判定ちゃん機能】で、初見さんや常連さんを判別**
-   - 初めての視聴者を判別し、個別に挨拶してくれます
-   - 1 週間以上の間隔が空くと、挨拶のコメントも変化します
-   - 「初見詐欺」を見破る機能も搭載
-4. **ギフト・メンバー限定への機能制限も可能**
-   - すべてのおみくじ・ミニゲームは、ギフト限定等条件を絞ることが可能
-   - メンバー、サブスク限定のおみくじの設定が可能
-   - 金額に応じて、メッセージも変えられます
-5. **【タイマー機能】でチャンネル登録を促す**
-   - 現在の視聴数・高評価数をトーストで表示できます
-   - SNS やファンクラブの告知も自動投稿
-   - 投稿間隔も設定可能で、時報代わりにも使えます
+### ✨ パッケージごとの機能
+
+搭載されている機能はパッケージによって異なります。おみくじ、カウンター、ゲーム、ユーザー管理など、各パッケージで実際に利用できる機能や使い方については、それぞれの README をご覧ください。
 
 ## インストール (Installation)
 
@@ -66,7 +50,7 @@
 > 現在のバージョンは **おみくじBOT エディター** から確認できます。
 > パッケージに「おみくじBOT エディター」が含まれていない場合でも、**このアップグレード手順を実行すれば新規導入として利用できます。**無料です!
 
-#### アップグレード手順
+**アップグレード手順**
 
 ![](../../images/installation-1792770461531.webp)
 
@@ -83,13 +67,11 @@
 
 - **注意**：アップグレード後、一部設定がデフォルトに戻る場合があります。バックアップは必ず行って下さい。
 
-
 ## つかいかた (Usage)
 
 > パッケージによって、利用シーンは様々です。詳しくは、下記の Readme をご覧ください。
 
 - [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate README](/common/StrawberryChocolate/README.md)
-
 
 ## カスタマイズ（Customization）
 
@@ -101,30 +83,26 @@
 - アプリと同じフォルダにある **`editor.html`** を開くと起動できます。
 - 詳しくは [おみくじBOT エディター README](/core/ConfigEditor/README.md) をご覧ください。
 
-
 ## よくある質問 (FAQ)
 
 わんコメの機能については [よくある質問](https://onecomme.com/docs/faq) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
 
-
-> おみくじの内容、エディター関連についての内容は [おみくじBOT エディター README](/core/ConfigEditor/README.md) の [よくある質問](/core/ConfigEditor/README.md#%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-faq) をご覧ください。
+> おみくじの内容、エディター関連についての内容は [おみくじBOT エディター README](/core/ConfigEditor/README.ja.md) の [よくある質問](/core/ConfigEditor/README.ja.md#%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-faq) をご覧ください。
 
 ## トラブルシューティング (Troubleshooting)
 
 わんコメの機能については [トラブルシューティング](https://onecomme.com/docs/trouble-shooting) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
 
-
 ### 設定・表示・音声関連
 
-- [Q. OBS 側で非表示にしていても、BOT のコメントが勝手に動いてしまう](/template/jp/troubleshooting/12_infoOmikujiBot/trouble_1202_OBSSound.md)
-- [Q. キャラクター画像が表示されない](/template/jp/troubleshooting/12_infoOmikujiBot/trouble_1203_CharacterImage.md)
-- [Q. WordParty の音が配信に出ない](/template/jp/troubleshooting/12_infoOmikujiBot/trouble_1206_infoWordParty.md)
+- [Q. OBS 側で非表示にしていても、BOT のコメントが勝手に動いてしまう](/template/jp/troubleshooting/OmikujiBot/troubleshooting_ObsSoundPage.md)
+- [Q. キャラクター画像を追加したい](/template/jp/troubleshooting/OmikujiBot/troubleshooting_CharacterImagePage.md)
+- [Q. WordParty の音が配信に出ない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_WordPartyPage.md)
 
 ### おみくじ関連
 
-- [Q. コメントでおみくじが反応しない](/template/jp/troubleshooting/12_infoOmikujiBot/trouble_1204_CommentOmikuji.md)
-- [Q. おみくじが YouTube のコメントに反映されていない](/template/jp/troubleshooting/12_infoOmikujiBot/trouble_1205_OmikujiPlatform.md)
-
+- [Q. コメントでおみくじが反応しない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_CommentOmikujiPage.md)
+- [Q. おみくじが YouTube のコメントに反映されていない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_OmikujiPlatformPage.md)
 
 ## クレジット（Credits）
 
@@ -137,7 +115,6 @@
 
 - [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate README](/common/StrawberryChocolate/README.md)
 
-
 ## ライセンス（License）
 
 ### アプリ本体（ジェネレーター・エディター・プラグイン）
@@ -149,23 +126,12 @@
 - パッケージに含まれるデータ・イラスト・音源は、本ライセンスの対象外です。各パッケージのライセンスをご確認ください。
 - 本ソフトウェアは現状のまま（AS IS）提供されており、明示または黙示を問わず、いかなる保証も行いません。
 
-### 効果音
-
-- 効果音には CC0 ライセンスの素材を使用しています。
-- 詳細は おみくじBOT 本体のクレジット をご確認ください。
-
-
-### パッケージデータ
-
-パッケージごとにライセンス形態（商用利用可否・改変可否など）が異なります。詳しくは各パッケージの README または商品ページをご確認ください。
-
-
 ## バージョン情報 (Version)
 
 > 詳細な変更履歴は [Releases](https://github.com/Pintocuru/OmikujiBot-Docs/releases) をご覧ください。
 
----
+***
 
 作成者：Pintocuru(せすじピンとしてます) @pintocuru
 
-[Twitter](https://twitter.com/pintocuru) | [YouTube](https://www.youtube.com/@pintocuru)
+[Twitter](https://twitter.com/pintocuru) | [YouTube](https://www.youtube.com/@pintocuru) | [GitHub](https://github.com/pintocuru)

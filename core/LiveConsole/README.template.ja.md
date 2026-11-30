@@ -10,6 +10,8 @@
 
 ## このアプリは何？（Features）
 
+![](../../images/ManagerPlugin-1796022231921.webp)
+
 ### 配信中の操作や記録の閲覧、ブラウザゲームなどを行うコンソール
 
 - 【おみくじBOT ライブコンソール】は、[おみくじBOT プラグイン](/core/EditorPlugin/README.md) と連携し、配信中の操作や記録の閲覧、ブラウザゲームなどを行うアプリです。
@@ -103,7 +105,6 @@
 ## バージョン情報 (Version)
 
 ![version_ReleasesLink](../../template/jp/version/version_ReleasesLink.md)
-
 
 ![contact_Author](../../template/jp/contact/contact_Author.md)
 

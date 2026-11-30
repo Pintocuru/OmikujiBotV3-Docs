@@ -4,17 +4,17 @@ Obsidian の Templater と `src/expandEmbeds.js` で README を生成する際�
 
 ## 1. 用語とファイル種別
 
-- **README テンプレート**: `docs/**/README.template.<lang>.md`。製品ごとの README の元。
-- **部品**: `docs/template/<lang>/` 配下の md。README テンプレートが `![名前](パス)` で展開する。
+- **README テンプレート**: `core/`・`common/`・`2026-Q4/` など、製品フォルダ直下の `README.template.<lang>.md`。製品ごとの README の元。ルートの `README.ja.md` はテンプレートではなく、直接編集する（[root-readme.md](./root-readme.md) 参照）。
+- **部品**: `template/<lang>/` 配下の md。現在あるのは `template/jp/` のみ。README テンプレートが `![名前](パス)` で展開する。
 - **Section**: ファイル名が `Section.md` で終わる部品。見出し（H2、必要なら H3）を含み、そのまま README のセクションになる。全製品で同じ構成の内容（FAQ・トラブルシューティング）に使う。
 - **Page**: ファイル名が `Page.md` で終わる部品。README からリンクで開く単独ページで、埋め込まない。
 - **生成物**: `README.md` / `README.<lang>.md`。直接編集しない（再生成で上書きされる）。
 
 ## 2. 基本原則
 
-1. **日本語（jp）が正。** `docs/template/en/` と、各製品の英語版テンプレート（`README.template.md`）は読まない・編集しない。英語版は日本語版の完成後に作り直す。
+1. **日本語（jp）が正。** 英語版の部品フォルダ（未作成）と、各製品の英語版テンプレート（`README.template.md`）は読まない・編集しない。英語版は日本語版の完成後に作り直す。
 2. 生成物（`README.md` / `README.<lang>.md`）は直接編集しない。`expandEmbeds` が上書きする。編集対象はテンプレートと部品。
-3. 部品は複数の製品から埋め込まれる。部品を変更する前に、`docs/` 内の全ての参照元を調べて報告する。
+3. 部品は複数の製品から埋め込まれる。部品を変更する前に、このリポジトリ内の全ての参照元を調べて報告する。
 4. 迷ったら変更せず、報告する。
 
 ## 3. 作業の進め方
@@ -28,6 +28,13 @@ Obsidian の Templater と `src/expandEmbeds.js` で README を生成する際�
 ### 編集段階（承認後）
 
 - 依頼文に「校正」とあれば**校正モード**、「編集」とあれば**編集モード**。指定がなければ校正モード。
+
+### 生成
+
+- 生成は Obsidian 上で行う。Templater のユーザースクリプトフォルダには、このリポジトリの `src/` を指定する。
+- テンプレート末尾の `<%* await tp.user.expandEmbeds(tp, 'ja') %>` が実行されると、`README.ja.md` がテンプレートと同じフォルダに生成される。言語を指定しない英語版（デフォルト）は `README.md` になる。
+- 部品の埋め込みは入れ子を含めて展開される。見つからない部品・画像、循環参照などがあると `expandEmbeds` がエラーにして生成を中止し、既存の生成物は書き換わらない。
+- 生成の仕組み全体は [../architecture/README.md](../architecture/README.md) を参照する。
 
 ## 4. 校正モードで直してよいもの・いけないもの
 
@@ -78,13 +85,13 @@ Obsidian の Templater と `src/expandEmbeds.js` で README を生成する際�
 | ------------------------------------- | ------------------------------------------------------------ |
 | README テンプレートからの部品埋め込み | `../../template/jp/<category>/<file>.md`                     |
 | 他の README・ドキュメントへのリンク   | ルート絶対（`/core/…` など）                                 |
-| 画像                                  | 画像を書くファイルからの相対パスで `docs/images/` 直下を指す |
+| 画像                                  | 画像を書くファイルからの相対パスで `images/` 直下を指す |
 
 ### 画像パスの事情
 
 部品の画像は `../../../images/xxx.webp` のような相対パスで書く（深さは部品の置き場所で変わる）。GitHub 上で部品や README のプレビューに画像を表示するための対策である。
 
-- 画像は `docs/images/` 直下のみ使える。ウィキリンク形式（`![[…]]`）や他のフォルダの画像は `expandEmbeds` がエラーにして生成を中止する。
+- 画像は `images/` 直下のみ使える。ウィキリンク形式（`![[…]]`）や他のフォルダの画像は `expandEmbeds` がエラーにして生成を中止する。
 - 画像のファイル名と `../` の数を変更しない。
 
 ## 8. ファイル命名規則
@@ -93,11 +100,11 @@ Obsidian の Templater と `src/expandEmbeds.js` で README を生成する際�
 - `<category>` はフォルダ名と同じ小文字。`_common` 内は `common_` とする。
 - 例: `faq_OneComme.md`、`usage_FirstCounter.md`、`license_App.md`
 - **Section は末尾に `Section`、Page は末尾に `Page` を付ける**（例: `faq_OmikujiBotSection.md`、`faq_GiftPage.md`）。FAQ とトラブルシューティングの Page は、質問の種類ごとのサブフォルダに置く。
-- 改名・移動・削除・統合の前に、`docs/` 内の全ての参照元（README テンプレート、部品、`README.special.md` など）を調べて一覧で報告し、承認を得てから実施する。
+- 改名・移動・削除・統合の前に、このリポジトリ内の全ての参照元（README テンプレート、部品、`README.special.md` など）を調べて一覧で報告し、承認を得てから実施する。
 
 ## 9. 変更不可のファイル
 
-- `docs/template/jp/installation/Installation_31_OBS33-install-guide.md`
+- `template/jp/installation/Installation_31_OBS33-install-guide.md`
   - 一般公開済みのため、**ファイルの変更・削除・改名・移動をしない。フォルダ（`installation/`）も変更しない。**
   - 名前を変えた新しいファイルを作成するのは許可する（元のファイルは残す）。
 

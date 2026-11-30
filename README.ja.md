@@ -14,9 +14,8 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 1. **はじめての方**: まず [おみくじ BOT](core/OmikujiBot/README.ja.md) の README を読んでください。
 2. **使いたいパッケージを選ぶ**: 下の [パッケージ一覧](#パッケージ一覧) から、気になるものの README を開いてください。インストール方法・使い方・よくある質問は、各パッケージの README に書いてあります。
 3. **導入・バージョンアップ**
-   - [おみくじ BOT のアップグレード](template/installation/Installation_52_VersionUp.md)
+   - [おみくじ BOT のアップグレード](template/jp/installation/installation_VersionUp.md)
    - [おみくじ BOT 演出用 WordParty2.0 の導入](core/OmikenWordParty/README.ja.md)
-   - [おみくじ BOT コンフィグエディター PRO (有料版) のご案内](template/installation/Installation_51_ProUpgradeTemplate.md)
 
 ## アプリ本体・関連ツール (`core/`)
 
@@ -24,7 +23,8 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 | -------------------------------------------------------- | ------------------------------------------------- |
 | [おみくじ BOT](core/OmikujiBot/README.ja.md)             | わんコメで動く BOT ソフトウェア                   |
 | [おみくじBOT エディター](core/ConfigEditor/README.ja.md) | おみくじ BOT のデータを編集できるアプリケーション |
-| [エディタープラグイン](core/EditorPlugin/README.ja.md)   | おみくじ BOT の補助プラグイン                     |
+| [おみくじBOT プラグイン](core/ManagerPlugin/README.ja.md) | おみくじ BOT の補助プラグイン                     |
+| [ライブコンソール](core/LiveConsole/README.ja.md)        | 配信中の操作や記録の閲覧、ブラウザゲームなどを行うアプリケーション |
 | [演出用 WordParty2.0](core/OmikenWordParty/README.ja.md) | おみくじ BOT 用の WordParty テンプレート          |
 
 ## パッケージ一覧
@@ -47,12 +47,21 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 
 ## フォルダ構成
 
-| フォルダ    | 内容                                                         |
-| ----------- | ------------------------------------------------------------ |
-| `2026-Q4/`  | パッケージごとの README (リリースした四半期ごと)             |
-| `common/`   | 基本のパッケージの README                                    |
-| `core/`     | アプリ本体・関連ツールの README                              |
-| `template/` | 各 README の共通部分 (インストール・FAQ など) の元になる部品 |
+| フォルダ・ファイル | 内容                                                         |
+| ------------------ | ------------------------------------------------------------ |
+| `2026-Q4/`         | パッケージごとの README (リリースした四半期ごと)             |
+| `common/`          | 基本のパッケージの README                                    |
+| `core/`            | アプリ本体・関連ツールの README                              |
+| `template/`        | 各 README の共通部分 (インストール・FAQ など) の元になる部品 |
+| `images/`          | README で使う画像                                            |
+| `src/`             | README を生成するスクリプト (`expandEmbeds.js`)              |
+| `development/`     | 開発者向けドキュメント (規約・構成・作業記録)                |
+| `index.base`       | Obsidian で部品と製品テンプレートを一覧する索引ファイル     |
+
+## 開発者向け
+
+- このリポジトリは Obsidian で管理されており、各パッケージの README はテンプレートと部品から生成しています。
+- 書き方のルールは [開発ドキュメントの使い分け](development/conventions/README.md)、構成と生成の仕組みは [構成資料](development/architecture/README.md) を参照してください。
 
 ## ライセンス
 

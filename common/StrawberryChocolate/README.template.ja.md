@@ -39,7 +39,7 @@
 
 ## インストール（Installation）
 
-![installation_ProPackage](../../template/jp/installation/installation_ProPackage.md)
+![installation_Package](../../template/jp/installation/installation_Package.md)
 
 ## つかいかた（Usage）
 

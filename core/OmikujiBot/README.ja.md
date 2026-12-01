@@ -11,13 +11,11 @@ Generator は Plugin がなくても利用できます。一方、Console はユ
 - [おみくじBOT ストロベリーショコラ StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
 - [おみくじBOT 命の砂時計 LifeHourglass](https://pintocuru.booth.pm/items/9219010)
 
-
 ## はじめに（Intro）
 
 - [わんコメ](https://onecomme.com/) の機能を前提としたソフトウェアです。
 - 本ソフトウェアの利用は自己責任でお願いいたします。
 - 仕様は予告なく変更される場合があります。
-
 
 ## このアプリは何？（Features）
 
@@ -55,7 +53,6 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - [おみくじBOT ストロベリーショコラ StrawberryChocolate README](/common/StrawberryChocolate/README.ja.md)
 - [おみくじBOT 命の砂時計 LifeHourglass README](/2026-Q4/LifeHourglass/README.ja.md)
 
-
 ## カスタマイズ（Customization）
 
 ### 「おみくじBOT エディター」で自由におみくじを編集できる
@@ -66,11 +63,9 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - アプリと同じフォルダにある **`editor.html`** を開くと起動できます。
 - 詳しくは [おみくじBOT エディター README](/core/ConfigEditor/README.ja.md) をご覧ください。
 
-
 ## よくある質問 (FAQ)
 
 わんコメの機能については [よくある質問](https://onecomme.com/docs/faq) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
-
 
 > おみくじの内容、エディター関連についての内容は [おみくじBOT エディター README](/core/ConfigEditor/README.ja.md) の [よくある質問](/core/ConfigEditor/README.ja.md#%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-faq) をご覧ください。
 
@@ -89,7 +84,6 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - [Q. コメントでおみくじが反応しない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_CommentOmikujiPage.md)
 - [Q. おみくじが YouTube のコメントに反映されていない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_OmikujiPlatformPage.md)
 
-
 ## クレジット（Credits）
 
 ### ♫ 効果音・ジングル
@@ -102,7 +96,6 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - [おみくじBOT ストロベリーショコラ StrawberryChocolate README](/common/StrawberryChocolate/README.ja.md)
 - [おみくじBOT 命の砂時計 LifeHourglass README](/2026-Q4/LifeHourglass/README.ja.md)
 
-
 ## ライセンス（License）
 
 ### アプリ本体（ジェネレーター・エディター・プラグイン）
@@ -114,11 +107,9 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - パッケージに含まれるデータ・イラスト・音源は、本ライセンスの対象外です。各パッケージのライセンスをご確認ください。
 - 本ソフトウェアは現状のまま（AS IS）提供されており、明示または黙示を問わず、いかなる保証も行いません。
 
-
 ## バージョン情報 (Version)
 
 > 詳細な変更履歴は [Releases](https://github.com/Pintocuru/OmikujiBot-Docs/releases) をご覧ください。
-
 
 ***
 

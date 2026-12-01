@@ -10,7 +10,6 @@
 - 本ソフトウェアの利用は自己責任でお願いいたします。
 - 仕様は予告なく変更される場合があります。
 
-
 ## このプラグインは何？（Features）
 
 ![](../../images/ManagerPlugin-1796022336253.webp)
@@ -69,7 +68,6 @@
 
 わんコメの機能については [よくある質問](https://onecomme.com/docs/faq) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
 
-
 ### Q. 「ジェネレーターに保存」したデータはどこにある？
 
 - プラグインが管理する保存データとして保存されます。
@@ -89,7 +87,6 @@
 ## トラブルシューティング (Troubleshooting)
 
 わんコメの機能については [トラブルシューティング](https://onecomme.com/docs/trouble-shooting) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
-
 
 ### Q. プラグインを入れたのにアナウンスが出ません
 
@@ -124,11 +121,9 @@
 - パッケージに含まれるデータ・イラスト・音源は、本ライセンスの対象外です。各パッケージのライセンスをご確認ください。
 - 本ソフトウェアは現状のまま（AS IS）提供されており、明示または黙示を問わず、いかなる保証も行いません。
 
-
 ## バージョン情報 (Version)
 
 > 詳細な変更履歴は [Releases](https://github.com/Pintocuru/OmikujiBot-Docs/releases) をご覧ください。
-
 
 ***
 

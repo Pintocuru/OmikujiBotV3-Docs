@@ -39,7 +39,6 @@
 1. [わんコメ カスタムテンプレートの導入](/template/jp/installation/installation_TemplateInstall.md)
 2. [OBSにテンプレートを入れる](/core/OmikujiBot/sub/obs33_Installation.md)
 
-
 ## カスタマイズ（Customization）
 
 ### 「おみくじBOT エディター」でカラー変更を行う
@@ -84,7 +83,6 @@
 - [Q. おみくじ表示時、好きなサウンドを鳴らすには](/template/jp/faq/OmikujiEdit/faq_OmikujiSoundPage.md)
 - [Q. おみくじ表示時にWordPartyを鳴らす](/template/jp/faq/OmikujiEdit/faq_OmikujiWordPartyPage.md)
 
-
 ### Q. 「個人情報が流出するバージョン」はあるんですか？
 
 あってたまるか。
@@ -104,7 +102,6 @@
 - [Q. コメントでおみくじが反応しない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_CommentOmikujiPage.md)
 - [Q. おみくじが YouTube のコメントに反映されていない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_OmikujiPlatformPage.md)
 
-
 ## ライセンス（License）
 
 ### JSON データ
@@ -113,12 +110,10 @@
 - 内容には、生成AIを利用して作成・推敲したものが含まれます。
 - 利用については各自の責任でお願いします。
 
-
 ### 画像・イラスト等について
 
 - パッケージに含まれる画像・イラスト等は、各権利者の許諾に基づき、アプリ内での利用に限り同梱しています。
 - 抽出・再配布・単体利用は禁止されています。
-
 
 ![](../../images/LifeHourglass-1796019531059.webp)
 
@@ -133,12 +128,10 @@
 - パッケージに含まれるデータ・イラスト・音源は、本ライセンスの対象外です。各パッケージのライセンスをご確認ください。
 - 本ソフトウェアは現状のまま（AS IS）提供されており、明示または黙示を問わず、いかなる保証も行いません。
 
-
 ### 効果音
 
 - 効果音には CC0 ライセンスの素材を使用しています。
 - 詳細は おみくじBOT 本体のクレジット をご確認ください。
-
 
 ## バージョン情報 (Version)
 

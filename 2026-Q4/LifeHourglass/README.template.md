@@ -1,107 +1,85 @@
-# OmikujiBot StrawberryChocolate README
+# LifeHourglass
 
-Last updated: <% tp.date.now('YYYY/MM/DD') %>
+Last Updated: <% tp.date.now('YYYY/MM/DD') %>
 
-![intro_11](../../template/en/intro/intro_11.md) a template.
-
-This is the readme for [OmikujiBot StrawberryChocolate](https://pintocuru.booth.pm/items/7733810), distributed on BOOTH.
-
-![intro_22_IntroOneComme](../../template/en/intro/intro_22_IntroOneComme.md)
+![](../../images/LifeHourglass-1796020325734.webp)
 
 ## What is this template? (Features)
 
-### A generator that gives OneComme BOT features
+### Crystallizing your viewers' watch time
 
-- "OmikujiBot" is a generator that adds BOT features to OneComme.
-- When someone posts a specific word (such as "おみくじ") in chat, a random result is shown on your stream screen.
-- It can also trigger under specific conditions, such as for first-time viewers (their first-ever comment) or a viewer's 100th comment overall, and display something on your stream screen.
-- The BOT character is "Strawberry Chocolat", an original character of the Pintoku project (Pin to Kuru Kikaku).
-  - She has a caring, big-sister vibe, and her sweet, polite hospitality is her charm.
+- An hourglass generator that quantifies the watch time (in seconds) of active viewers as "sand grains".
+- Calculates seconds from the concurrent viewer count, stacking sand grains together with your viewers.
+- When you receive a gift, sand grains corresponding to the gift amount are also added.
+- This is the version that does not leak personal information.
 
-![features_11_HowToPlay](../../template/en/features/features_11_HowToPlay.md)
+### How sand grains are added
 
-### Strawberry Chocolat's Character Profile
+- Watch time: Adds 1 sand grain per second per viewer.
+- Gifts: Adds sand grains based on the amount (equivalent to 10 JPY = 60 grains, 100 JPY = 600 grains).
 
-![Illustration of Strawberry Chocolat (smiling)](../../images/StrawberryChocolate-1792723579455.webp)
+Sand grains from watch time and gifts are added to the same counter.
 
-- **Personality**
-  - A caring, attentive type who can't leave someone in trouble alone.
-  - She has a big sister's calm and warmth, and puts people at ease.
-- **Manner of speaking**
-  - Polite and soft-spoken as a rule.
-  - She speaks in a tone that gently wraps people up, and occasionally adds humor to lighten the mood.
-  - She addresses people with a friendly "-san", with a slightly indulgent nuance.
-    - If you misbehave, she might tease you with "-chan"?
+### Display details
 
-![Installation_92_OmikujiBotPROSet](../../template/en/installation/Installation_92_OmikujiBotPROSet.md)
+- Main display: Number of accumulated sand grains
+- Sub display: Number of hourglass vessel icons
 
 ## Usage
 
-![usage_92_OmikujiActivation](../../template/en/usage/usage_92_OmikujiActivation.md)
+When you start streaming, the count begins at 0, and sand grains increase according to the concurrent viewer count and elapsed time. If you receive a gift, sand grains corresponding to the amount are also added.
 
-![usage_JankenHonda](../../template/en/usage/usage_JankenHonda.md)
+## Installation
 
-![usage_FirstCounter](../../template/en/usage/usage_FirstCounter.md)
+![installation_Package](../../template/en/installation/installation_Package.md)
 
-![usage_Gift](../../template/en/usage/usage_Gift.md)
+## Customization
 
-![usage_CountStream](../../template/en/usage/usage_CountStream.md)
+### Changing colors with "OmikujiBOT Editor"
 
-![usage_CheckNumber](../../template/en/usage/usage_CheckNumber.md)
+![](../../images/LifeHourglass-1796019329378.webp)
 
-![customization_21_ConfigEditor](../../template/en/customization/customization_21_ConfigEditor.md)
+- The paid version includes **OmikujiBOT Editor** (an app for editing omikuji data).
+- You can launch it by opening **`editor.html`** in the same folder as the app.
+- For details, see the [OmikujiBOT Editor README](/core/ConfigEditor/README.md).
 
-![customization_11_illust](../../template/en/customization/customization_11_illust.md)
+![faq_OmikujiBotSection](../../template/en/faq/faq_OmikujiBotSection.md)
 
-![faq_91_OmikujiBotSet](../../template/en/faq/faq_91_OmikujiBotSet.md)
+### Q. Is there a "version that leaks personal information"?
 
-![troubleshooting_91_OmikujiBotSet](../../template/en/troubleshooting/troubleshooting_91_OmikujiBotSet.md)
+Of course not.
 
-## Credits
+![troubleshooting_OmikujiBotSection](../../template/en/troubleshooting/troubleshooting_OmikujiBotSection.md)
 
-### Illustrations of Strawberry Chocolat
+## License
 
-- pintocuru (Sesuji Pin Toshite Masu)
-- An original character by the author. Created using generative AI, then adjusted and edited by the author.
-- These assets were made exclusively for this app. Use for other purposes, reposting, and redistribution are prohibited.
+### JSON Data
 
-![Illustration of Strawberry Chocolat (singing)](../../images/StrawberryChocolate-1792730486518.webp)
+![license_PackageJson](../../template/en/license/license_PackageJson.md)
 
-My data is just a sample, so feel free to swap it out however you like~ ♡
+### Images & Illustrations
 
-![license_92_PackageLicense](../../template/en/license/license_92_PackageLicense.md)
+![license_PackageImage](../../template/en/license/license_PackageImage.md)
 
-## Version Information
+![](../../images/LifeHourglass-1796019531059.webp)
 
-### ver.261022
+It really has become a tough era for handling personal information, hasn't it...
 
-- **OmikujiBot version**: v3.0.0-alpha3
-- The games are narrowed down to "Rock-Paper-Scissors", with only first-time greetings and comment count management otherwise.
-- Chocolat's way of speaking is now more distinctive (adding small characters, as in "thaaank you", "nice to meeet you", etc.).
-- With the abolition of license keys, features that were PRO-only (such as font settings) can now be used.
-  - In other packages the editor is paid, but in this package it is free to use.
+### Application (Generator, Editor, Plugins)
 
-### ver.260217
+![license_App](../../template/en/license/license_App.md)
 
-- **OmikujiBot version**: v2.1.0
-- Added "Shrine Maiden's Omikuji (Normal)".
-- With the new "Meta Event" feature, new omikuji that react to likes and increases in viewer count have been added.
-- With the new "Simple Placeholder" feature, many parts have been changed from the advanced placeholders.
+### Sound Effects
 
-### ver.260120
+![license_SoundEffect](../../template/en/license/license_SoundEffect.md)
 
-- **OmikujiBot version**: v2.0.3
-- Increased the variations of each omikuji.
-- Some data has been changed to match the new features.
-  - Until recently, the "Zundamon" data was still left in... sorry about that.
+## Version
 
-### ver.251206
+### ver.261130
 
-- OmikujiBot version: v1.4.3
-- Newly created as sample data for "OmikujiBot", or as a PRO edition with a license.
-  - We plan to make this version the only PRO edition (with a license key) in future releases.
-  - Other releases may be offered as a "supporter edition" in addition to the "standard edition", but this is the only version with a license key.
+- **OmikujiBOT Version**: v3.0.0-beta5
+- Initial release
 
-![credits_99_sesupin](../../template/en/credits/credits_99_sesupin.md)
+![contact_Author](../../template/en/contact/contact_Author.md)
 
 <%* await tp.user.expandEmbeds(tp) %>

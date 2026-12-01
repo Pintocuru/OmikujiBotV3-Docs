@@ -75,9 +75,9 @@
 
 ## バージョン情報 (Version)
 
-### ver.261127
+### ver.261130
 
-- **おみくじBOT のバージョン**: v3.0.0-beta3
+- **おみくじBOT のバージョン**: v3.0.0-beta5
 - 新規作成
 
 ![contact_Author](../../template/jp/contact/contact_Author.md)

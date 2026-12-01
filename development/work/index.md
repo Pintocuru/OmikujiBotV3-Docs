@@ -11,4 +11,4 @@
 
 ## 文書一覧
 
-現在、work ファイルはない。
+- [登録の仕組み再設計仕様書（レイアウト単位の登録）](registration-redesign-layout-manifest.md): packagesの登録構造をマニフェスト・レイアウト定義単位で再設計する草案。

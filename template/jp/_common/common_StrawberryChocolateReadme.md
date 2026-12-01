@@ -1,1 +1,2 @@
-- [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate README](/common/StrawberryChocolate/README.md)
+- [おみくじBOT ストロベリーショコラ StrawberryChocolate README](/common/StrawberryChocolate/README.ja.md)
+- [おみくじBOT 命の砂時計 LifeHourglass README](/2026-Q4/LifeHourglass/README.ja.md)

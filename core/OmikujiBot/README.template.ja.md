@@ -43,13 +43,9 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - 幅の最大値は `2xl = 42rem`（672px）、最小値は `10rem`（160px）です。
   - この範囲を外れると、はみ出しなどの表示崩れが起こる可能性があります。
 
-### おみくじBOT のアップグレード / おみくじBOT エディターの新規導入
-
-![installation_VersionUp](../../template/jp/installation/installation_VersionUp.md)
-
 ## つかいかた (Usage)
 
-> パッケージによって、利用シーンは様々です。詳しくは、下記の Readme をご覧ください。
+> ボット、カウンター、ミニゲームなど、パッケージによって利用シーンは様々です。詳しくは、下記の Readme をご覧ください。
 
 ![common_StrawberryChocolateReadme](../../template/jp/_common/common_StrawberryChocolateReadme.md)
 

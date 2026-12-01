@@ -19,13 +19,13 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 
 ## アプリ本体・関連ツール (`core/`)
 
-| 名前                                                     | 内容                                              |
-| -------------------------------------------------------- | ------------------------------------------------- |
-| [おみくじ BOT](core/OmikujiBot/README.ja.md)             | わんコメで動く BOT ソフトウェア                   |
-| [おみくじBOT エディター](core/ConfigEditor/README.ja.md) | おみくじ BOT のデータを編集できるアプリケーション |
-| [おみくじBOT プラグイン](core/ManagerPlugin/README.ja.md) | おみくじ BOT の補助プラグイン                     |
-| [ライブコンソール](core/LiveConsole/README.ja.md)        | 配信中の操作や記録の閲覧、ブラウザゲームなどを行うアプリケーション |
-| [演出用 WordParty2.0](core/OmikenWordParty/README.ja.md) | おみくじ BOT 用の WordParty テンプレート          |
+| 名前                                                      | 内容                                                               |
+| --------------------------------------------------------- | ------------------------------------------------------------------ |
+| [おみくじ BOT](core/OmikujiBot/README.ja.md)              | わんコメで動く BOT ソフトウェア                                    |
+| [おみくじBOT エディター](core/ConfigEditor/README.ja.md)  | おみくじ BOT のデータを編集できるアプリケーション                  |
+| [おみくじBOT プラグイン](core/ManagerPlugin/README.ja.md) | おみくじ BOT の補助プラグイン                                      |
+| [コンソール](core/LiveConsole/README.ja.md)               | 配信中の操作や記録の閲覧、ブラウザゲームなどを行うアプリケーション |
+| [演出用 WordParty2.0](core/OmikenWordParty/README.ja.md)  | おみくじ BOT 用の WordParty テンプレート                           |
 
 ## パッケージ一覧
 
@@ -56,7 +56,7 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 | `images/`          | README で使う画像                                            |
 | `src/`             | README を生成するスクリプト (`expandEmbeds.js`)              |
 | `development/`     | 開発者向けドキュメント (規約・構成・作業記録)                |
-| `index.base`       | Obsidian で部品と製品テンプレートを一覧する索引ファイル     |
+| `index.base`       | Obsidian で部品と製品テンプレートを一覧する索引ファイル      |
 
 ## 開発者向け
 

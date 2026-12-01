@@ -1,4 +1,4 @@
-# おみくじBOT プラグイン OmikujiBot Plugin
+# おみくじBOT プラグインV3 ManagerPlugin
 
 最終更新日：<% tp.date.now('YYYY/MM/DD') %>
 
@@ -113,14 +113,6 @@
 ### アプリ本体（ジェネレーター・エディター・プラグイン）
 
 ![license_App](../../template/jp/license/license_App.md)
-
-### 効果音
-
-![license_SoundEffect](../../template/jp/license/license_SoundEffect.md)
-
-### パッケージデータ
-
-![license_PackageGeneric](../../template/jp/license/license_PackageGeneric.md)
 
 ## バージョン情報 (Version)
 

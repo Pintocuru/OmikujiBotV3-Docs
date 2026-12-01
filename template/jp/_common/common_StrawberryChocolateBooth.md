@@ -1,1 +1,2 @@
-- [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
+- [おみくじBOT ストロベリーショコラ StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
+- [おみくじBOT 命の砂時計 LifeHourglass](https://pintocuru.booth.pm/items/9219010)

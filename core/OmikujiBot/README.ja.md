@@ -1,6 +1,6 @@
 # おみくじBOT OmikujiBot
 
-最終更新日：2026/11/30
+最終更新日：2026/12/01
 
 OmikujiBot は、配信者向けコメントアプリ「わんコメ」で動作するアプリケーションを構築するソフトウェアです。共通の OmikujiBot エンジンは Generator、Console、Plugin などで構成され、配布パッケージによって搭載される機能や利用方法が異なります。
 
@@ -8,13 +8,16 @@ Generator は Plugin がなくても利用できます。一方、Console はユ
 
 このテンプレートは、下記のパッケージの内容を含みます。
 
-- [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
+- [おみくじBOT ストロベリーショコラ StrawberryChocolate](https://pintocuru.booth.pm/items/7733810)
+- [おみくじBOT 命の砂時計 LifeHourglass](https://pintocuru.booth.pm/items/9219010)
+
 
 ## はじめに（Intro）
 
 - [わんコメ](https://onecomme.com/) の機能を前提としたソフトウェアです。
 - 本ソフトウェアの利用は自己責任でお願いいたします。
 - 仕様は予告なく変更される場合があります。
+
 
 ## このアプリは何？（Features）
 
@@ -45,33 +48,13 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - 幅の最大値は `2xl = 42rem`（672px）、最小値は `10rem`（160px）です。
   - この範囲を外れると、はみ出しなどの表示崩れが起こる可能性があります。
 
-### おみくじBOT のアップグレード / おみくじBOT エディターの新規導入
-
-> 現在のバージョンは **おみくじBOT エディター** から確認できます。
-> パッケージに「おみくじBOT エディター」が含まれていない場合でも、**このアップグレード手順を実行すれば新規導入として利用できます。**無料です!
-
-**アップグレード手順**
-
-![](../../images/installation-1792770461531.webp)
-
-1. GitHub から [最新バージョン](https://github.com/Pintocuru/OmikujiBotV3/releases/latest) をダウンロードします。
-2. リリースノート下部の **「Assets」** から、 **「OmikujiBot_core\_」** と書かれたファイルをダウンロードします。
-3. ダウンロードした ZIP ファイルを **解凍** します。
-
-   ![](../../images/installation-1792770471574.webp)
-
-4. **わんコメを起動** します。
-5. 「テンプレート」画面で、アップグレードしたいテンプレートを選び、右側の **「フォルダを開く」** をクリックします。
-6. 解凍したファイルを、開いたフォルダへ **上書き保存** します。
-7. 念のため、**おみくじBOT エディターを起動し、バージョンが最新になっているか** を確認してください。
-
-- **注意**：アップグレード後、一部設定がデフォルトに戻る場合があります。バックアップは必ず行って下さい。
-
 ## つかいかた (Usage)
 
-> パッケージによって、利用シーンは様々です。詳しくは、下記の Readme をご覧ください。
+> ボット、カウンター、ミニゲームなど、パッケージによって利用シーンは様々です。詳しくは、下記の Readme をご覧ください。
 
-- [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate README](/common/StrawberryChocolate/README.md)
+- [おみくじBOT ストロベリーショコラ StrawberryChocolate README](/common/StrawberryChocolate/README.ja.md)
+- [おみくじBOT 命の砂時計 LifeHourglass README](/2026-Q4/LifeHourglass/README.ja.md)
+
 
 ## カスタマイズ（Customization）
 
@@ -81,11 +64,13 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 
 - 一部の配布パッケージには、**おみくじBOT エディター**（おみくじデータ編集用アプリ）が付属しています。
 - アプリと同じフォルダにある **`editor.html`** を開くと起動できます。
-- 詳しくは [おみくじBOT エディター README](/core/ConfigEditor/README.md) をご覧ください。
+- 詳しくは [おみくじBOT エディター README](/core/ConfigEditor/README.ja.md) をご覧ください。
+
 
 ## よくある質問 (FAQ)
 
 わんコメの機能については [よくある質問](https://onecomme.com/docs/faq) または [導入ガイド](https://onecomme.com/docs/guide) をご参照ください。
+
 
 > おみくじの内容、エディター関連についての内容は [おみくじBOT エディター README](/core/ConfigEditor/README.ja.md) の [よくある質問](/core/ConfigEditor/README.ja.md#%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F-faq) をご覧ください。
 
@@ -104,6 +89,7 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - [Q. コメントでおみくじが反応しない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_CommentOmikujiPage.md)
 - [Q. おみくじが YouTube のコメントに反映されていない](/template/jp/troubleshooting/OmikujiBot/troubleshooting_OmikujiPlatformPage.md)
 
+
 ## クレジット（Credits）
 
 ### ♫ 効果音・ジングル
@@ -113,7 +99,9 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 
 それぞれのパッケージでは、各種イラスト素材を使用しています。詳しくは、下記の Readme をご覧ください。
 
-- [おみくじBOT ストロベリーショコラ OmikujiBot StrawberryChocolate README](/common/StrawberryChocolate/README.md)
+- [おみくじBOT ストロベリーショコラ StrawberryChocolate README](/common/StrawberryChocolate/README.ja.md)
+- [おみくじBOT 命の砂時計 LifeHourglass README](/2026-Q4/LifeHourglass/README.ja.md)
+
 
 ## ライセンス（License）
 
@@ -126,9 +114,11 @@ OmikujiBot エンジンは、配布パッケージの用途に応じて、次の
 - パッケージに含まれるデータ・イラスト・音源は、本ライセンスの対象外です。各パッケージのライセンスをご確認ください。
 - 本ソフトウェアは現状のまま（AS IS）提供されており、明示または黙示を問わず、いかなる保証も行いません。
 
+
 ## バージョン情報 (Version)
 
 > 詳細な変更履歴は [Releases](https://github.com/Pintocuru/OmikujiBot-Docs/releases) をご覧ください。
+
 
 ***
 

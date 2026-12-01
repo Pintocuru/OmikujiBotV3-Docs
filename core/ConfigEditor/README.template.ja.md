@@ -1,4 +1,4 @@
-# おみくじBOT エディター OmikujiBot editor
+# おみくじBOT エディター ConfigEditor
 
 最終更新日：<% tp.date.now('YYYY/MM/DD') %>
 
@@ -39,10 +39,8 @@
 
 ## インストール (Installation)
 
-### [1. おみくじBOT のアップグレード / おみくじBOT エディターの新規導入](../../template/jp/installation/installation_VersionUp.md)
-
 - おみくじBOT エディターは、一部のおみくじBOT のパッケージに付属しています。
-- 付属していないパッケージでも、おみくじBOT エディターを無料で導入できます。
+	- [ストロベリーショコラ StrawberryChocolate](https://pintocuru.booth.pm/items/7733810) を除き、有料となっております。
 
 ## つかいかた (Usage)
 

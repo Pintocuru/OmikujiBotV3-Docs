@@ -1,0 +1,6 @@
+- Copyright © 2023-2027 Pintocuru
+- This software (OmikujiBOT) is provided under the Apache License 2.0.
+- As long as you follow the license terms, you may use, copy, modify, redistribute, and commercially exploit this software.
+- The official distribution locations are GitHub and the individual packages provided on BOOTH.
+- Data, illustrations, and sounds included in packages are outside the scope of this license. Please check the license of each package.
+- This software is provided "AS IS", without warranty of any kind, express or implied.

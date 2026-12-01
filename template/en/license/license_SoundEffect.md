@@ -1,0 +1,2 @@
+- Sound effects use CC0 licensed material.
+- For details, see the credits in the OmikujiBOT main app.

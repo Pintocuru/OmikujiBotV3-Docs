@@ -1,0 +1,3 @@
+- The JSON data included in this package is provided for use within the app.
+- Some of the content was created or refined using generative AI.
+- Use of the data is at your own responsibility.

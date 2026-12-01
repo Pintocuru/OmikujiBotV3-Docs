@@ -1,0 +1,2 @@
+- The contents of the omikuji can be **freely customized** to fit your stream.
+- However, the **characters used are copyrighted**, so please be mindful of the original works and the illustrators who created them.

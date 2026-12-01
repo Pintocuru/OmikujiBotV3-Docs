@@ -1,0 +1,3 @@
+- This software is based on the features of [OneComme](https://onecomme.com/).
+- Use this software at your own risk.
+- Specifications are subject to change without notice.

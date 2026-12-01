@@ -1,0 +1,2 @@
+- Images, illustrations, etc. included in packages are bundled with the permission of each rights holder, and are limited to use within the app.
+- Extraction, redistribution, and standalone use are prohibited.

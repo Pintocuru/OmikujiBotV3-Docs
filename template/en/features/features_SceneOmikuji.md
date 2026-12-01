@@ -1,0 +1,6 @@
+- **Morning streams**
+  - An "omikuji" that tells the fortune for the day makes the stream lively.
+- **Chatting streams**
+  - Characters react to viewer comments with jokes and retorts, naturally sparking conversation.
+- **Gaming streams**
+  - Even while you focus on the game, the BOT greets newcomers on your behalf, so you never miss first-time viewers.

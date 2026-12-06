@@ -32,10 +32,7 @@ Obsidian の Templater と `src/expandEmbeds.js` で README を生成する際�
 
 ### 生成
 
-- 生成は Obsidian 上で行う。Templater のユーザースクリプトフォルダには、このリポジトリの `src/` を指定する。
-- テンプレート末尾の `<%* await tp.user.expandEmbeds(tp, 'ja') %>` が実行されると、`README.ja.md` がテンプレートと同じフォルダに生成される。言語を指定しない英語版（デフォルト）は `README.md` になる。
-- 部品の埋め込みは入れ子を含めて展開される。見つからない部品・画像、循環参照などがあると `expandEmbeds` がエラーにして生成を中止し、既存の生成物は書き換わらない。
-- 生成の仕組み全体は [../architecture/README.md](../architecture/README.md) を参照する。
+生成は Obsidian 上で、テンプレート末尾の `<%* await tp.user.expandEmbeds(tp, 'ja') %>` を実行して行う。出力先・エラー・画像パスの変換は [../architecture/README.md](../architecture/README.md) を参照する。
 
 ## 4. 校正モードの範囲
 

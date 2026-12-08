@@ -1,4 +1,4 @@
-# おみくじBOT ユーザー全員名簿行き UserScore README
+# おみくじBOT リスナー全員名簿行き UserScore README
 
 最終更新日：<% tp.date.now('YYYY/MM/DD') %>
 

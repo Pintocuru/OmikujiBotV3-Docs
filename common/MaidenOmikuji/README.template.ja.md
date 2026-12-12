@@ -1,0 +1,87 @@
+# おみくじBOT 巫女さんのおみくじ MaidenOmikuji README
+
+最終更新日：<% tp.date.now('YYYY/MM/DD') %>
+
+配信者のためのコメントアプリ「わんコメ」で使用できる、おみくじのテンプレートです。
+
+視聴者のコメントでおみくじを引き、大吉から残念賞までの運勢と、恋愛・仕事・金運などのサブ運勢を巫女さんが告げます。ジェネレーターとエディターのパッケージです。
+
+## はじめに（Intro）
+
+![intro_Disclaimer](../../template/jp/intro/intro_Disclaimer.md)
+
+## このパッケージは何？（Features）
+
+### コメントで引ける、本格おみくじ
+
+- 視聴者がコメントすると、おみくじを引いて運勢を表示します。
+- 運勢は大吉・吉・中吉・小吉・末吉・凶・大凶・残念賞の8種類です。大凶の代わりに「残念賞」が入っています。
+- 運勢ごとに、巫女さんの言葉が変わります。
+
+### サブ運勢つき
+
+- 恋愛・対人・仕事・学業・金・健康・趣味・行動の8カテゴリから、サブ運勢も表示されます。
+- 同じ運勢でも、引くたびに言葉が変わります。
+
+### エディターで編集できる
+
+- おみくじBOT エディターで、運勢の言葉や表示を編集できます。
+
+## インストール（Installation）
+
+このパッケージは、前提として 【おみくじBOT プラグイン】 が必要です。
+
+- [わんコメにプラグインをインストールする](../../template/jp/installation/installation_PluginPage.md)
+
+![installation_Package](../../template/jp/installation/installation_Package.md)
+
+## つかいかた（Usage）
+
+### おみくじを引くには
+
+1. わんコメを起動し、おみくじBOT プラグインを **ON** にします
+2. このテンプレートを配信ソフトに読み込みます
+3. 視聴者がコメントすると、おみくじの結果が表示されます
+
+### 言葉を編集するには
+
+- パッケージに含まれるエディター（`editor.html`）を開くと、運勢やサブ運勢の言葉を編集できます。
+
+## よくある質問 (FAQ)
+
+![faq_OneComme](../../template/jp/faq/faq_OneComme.md)
+
+### Q. 大凶は出ますか？
+
+- 出ます。大凶のほかに「残念賞」も入っています。
+
+### Q. 運勢の言葉を変えられますか？
+
+- エディターで編集できます。配信に合わせた言葉に書き換えられます。
+
+## トラブルシューティング (Troubleshooting)
+
+![troubleshooting_OneComme](../../template/jp/troubleshooting/troubleshooting_OneComme.md)
+
+### Q. コメントしてもおみくじが表示されません
+
+- プラグインが **ON になっていない** 可能性があります。わんコメ側で、プラグインの状態を確認してください。
+
+## ライセンス（License）
+
+### アプリ本体（ジェネレーター・エディター・プラグイン）
+
+![license_App](../../template/jp/license/license_App.md)
+
+## バージョン情報 (Version)
+
+### ver.261212
+
+- **おみくじBOT のバージョン**: v3.0.0-beta15
+- 新規作成
+
+![version_ReleasesLink](../../template/jp/version/version_ReleasesLink.md)
+
+![contact_Author](../../template/jp/contact/contact_Author.md)
+
+<%* await tp.user.expandEmbeds(tp,'ja') %>

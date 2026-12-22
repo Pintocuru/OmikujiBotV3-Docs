@@ -59,7 +59,7 @@
 
 #### `twinkle`
 
-- fairy-twinklemp3 [https://freesound.org/people/sparklepunk_/sounds/620672/](https://freesound.org/people/sparklepunk_/sounds/620672/)
+- fairy-twinklemp3 [https://freesound.org/people/sparklepunk\_/sounds/620672/](https://freesound.org/people/sparklepunk_/sounds/620672/)
 - licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 #### `slide_card`
@@ -88,7 +88,7 @@
 
 #### `twinkle`
 
-- fairy-twinklemp3 [https://freesound.org/people/sparklepunk_/sounds/620672/](https://freesound.org/people/sparklepunk_/sounds/620672/)
+- fairy-twinklemp3 [https://freesound.org/people/sparklepunk\_/sounds/620672/](https://freesound.org/people/sparklepunk_/sounds/620672/)
 - licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 #### `coinDrop`
@@ -179,7 +179,7 @@
 - licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - 画像のライセンスも CC0 1.0 です。(自由にお使いください)
 
-### スイカゲーム (GouseiSuika)
+### スイカジェネレーター (GouseiSuika)
 
 #### `pop_in`
 

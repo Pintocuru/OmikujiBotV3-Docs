@@ -1,5 +1,7 @@
 # 初春おみくじ2027 ShoshunOmikuji
 
+https://manage.booth.pm/items/9487487/
+
 ### 商品紹介文
 
 ```

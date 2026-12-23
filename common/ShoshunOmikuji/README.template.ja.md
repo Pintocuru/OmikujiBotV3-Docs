@@ -73,6 +73,18 @@
 
 ![license_App](../../template/jp/license/license_App.md)
 
+### 音源について
+
+#### `koto`
+
+- <https://freesound.org/people/Mondschein90/sounds/175672/>
+- licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+#### `bingo_spinner`
+
+- <https://freesound.org/people/deltaknightone/sounds/634197/>
+- licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+
 ## バージョン情報 (Version)
 
 ### ver.261212

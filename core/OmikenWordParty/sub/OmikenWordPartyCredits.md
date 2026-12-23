@@ -26,7 +26,7 @@
 
 #### `bingo_spinner`
 
-- <https://freesound.org/people/Kagateni/sounds/404359/>
+- <https://freesound.org/people/deltaknightone/sounds/634197/>
 - licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 #### 運勢の画像の枠

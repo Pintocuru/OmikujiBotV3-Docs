@@ -38,7 +38,7 @@ https://x.com/pintocuru
 
 ▼ インストール方法
 GitHub にて公開しています
-https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/2026-Q4/ShokenEncounter/README.ja.md
+https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/2027-Q1/ShokenEncounter/README.ja.md
 
 ▼ おみくじBOT プラグイン V3（おみくじBOT用補助プラグイン、無料）
 https://pintocuru.booth.pm/items/9259437

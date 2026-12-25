@@ -1,8 +1,8 @@
-# 初春おみくじ2027（ShoshunOmikuji）仕様書
+# 初春おみくじ（ShoshunOmikuji）仕様書
 
 - 種別：テンプレート（ジェネレーター・エディター）
 - 作成：2026-12-23（完成前の確認中）
-- 名前：初春おみくじ2027 / `ShoshunOmikuji`
+- 名前：初春おみくじ / `ShoshunOmikuji`
 
 ## コンセプト
 

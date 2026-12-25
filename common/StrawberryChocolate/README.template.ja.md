@@ -43,7 +43,7 @@
 
 ## つかいかた（Usage）
 
-### おみくじを発動させるには
+### おみくじを引くには
 
 ![usage_OmikujiActivation](../../template/jp/usage/usage_OmikujiActivation.md)
 

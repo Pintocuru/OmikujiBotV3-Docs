@@ -31,7 +31,7 @@ https://github.com/Pintocuru/OmikujiBotV3-Docs/blob/main/core/OmikujiBot/sub/obs
 🔌 おみくじBOT プラグインV3 の導入を推奨します
 
 わんコメをサーバーとして利用できるプラグインを入れると
-ユーザーリストも表示できるようになります。
+おみくじの保存がカンタンになります♪
 
 ▼ おみくじBOT プラグイン V3（おみくじBOT用補助プラグイン、無料）
 https://pintocuru.booth.pm/items/9259437

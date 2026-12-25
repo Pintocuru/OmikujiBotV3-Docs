@@ -12,6 +12,8 @@
 
 ## このパッケージは何？（Features）
 
+![](../../images/ShoshunOmikuji-1798170729756.webp)
+
 ### コメントで引ける、本格おみくじ
 
 - 視聴者がコメントすると、おみくじを引いて運勢を表示します。
@@ -41,9 +43,17 @@
 
 1. わんコメを起動します（おみくじBOT プラグインを導入している場合は **ON** にします）
 2. このテンプレートを配信ソフトに読み込みます
-3. 視聴者がコメントすると、おみくじの結果が表示されます
+3. 視聴者が以下のコメントすると、おみくじの結果が表示されます
 
-### 言葉を編集するには
+> みくじ
+> omikuji
+> 御神籤
+> 運勢
+> うんせい
+
+「みくじ」「omikuji」はコメントのどこに含まれていても反応します。 「御神籤」「運勢」「うんせい」は、コメントの先頭にある場合のみ反応します。
+
+### トリガーを編集する(Pro版)
 
 - パッケージに含まれるエディター（`editor.html`）を開くと、運勢やサブ運勢の言葉を編集できます。
 
@@ -87,13 +97,13 @@
 
 ## バージョン情報 (Version)
 
-### ver.261212
+### ver.261225
 
-- **おみくじBOT のバージョン**: v3.0.0-beta15
+- **おみくじBOT のバージョン**: v3.0.0-beta21
 - 新規作成
 
 ![version_ReleasesLink](../../template/jp/version/version_ReleasesLink.md)
 
 ![contact_Author](../../template/jp/contact/contact_Author.md)
 
-<%\* await tp.user.expandEmbeds(tp,'ja') %>
+<%* await tp.user.expandEmbeds(tp,'ja') %>

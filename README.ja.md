@@ -33,6 +33,10 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 
 - [ストロベリーショコラ](common/StrawberryChocolate/README.ja.md)
 
+### 2027-Q1
+
+- [おしくらチェイン (OshikuraChain)](2027-Q1/OshikuraChain/README.ja.md)
+
 ### 2026-Q4
 
 - [命の砂時計 (LifeHourglass)](2026-Q4/LifeHourglass/README.ja.md)
@@ -49,6 +53,7 @@ BOOTH で配布しているパッケージの README を、ここから読むこ
 
 | フォルダ・ファイル | 内容                                                         |
 | ------------------ | ------------------------------------------------------------ |
+| `2027-Q1/`         | パッケージごとの README (リリースした四半期ごと)             |
 | `2026-Q4/`         | パッケージごとの README (リリースした四半期ごと)             |
 | `common/`          | 基本のパッケージの README                                    |
 | `core/`            | アプリ本体・関連ツールの README                              |
